@@ -1,0 +1,19 @@
+#This is sample data, and not being directly used by the program. This is just a backup
+
+
+1,The Great Gatsby,F. Scott Fitzgerald,Fiction,None,Read
+2,The Alchemist,Paulo Coelho,Fiction,None,Read
+3,Gone Girl,Gillian Flynn,Mystery,Hello,Read
+
+
+1,The Martian,Andy Weir,Science Fiction,None,Read
+2,Not gone,Gillian Flynn,Mystery,None,Read
+3,The Night Circus,Erin Morgenstern,Fantasy,None,Read
+4,The Road,Cormac McCarthy,Fiction,None,Read
+
+1,The Great Gatsby,F. Scott Fitzgerald,Fiction,None,Read
+2,Becoming,Michelle Obama,Autobiography,None,Read
+3,The Catcher in the Rye,J.D. Salinger,Fiction,None,Read
+4,Educated: A Memoir,Tara Westover,Autobiography,Yo No,Read
+5,The Alchemist,Paulo Coelho,Fiction,Noneejhn,Read
+6,The Road,Cormac McCarthy,Non-fiction,esiojf,Will Read
